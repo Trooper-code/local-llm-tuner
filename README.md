@@ -123,4 +123,4 @@ Once `SKILL.md` is installed, Antigravity will automatically load it whenever yo
 
 ## License
 
-Open source — feel free to use, modify, and fork.
+MIT
